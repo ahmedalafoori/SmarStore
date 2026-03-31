@@ -1,0 +1,78 @@
+/* ملف التنسيق الخاص بالمشروع */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f9f9fb;
+    color: #1f1f1f;
+}
+.navbar,
+.footer,
+.badge-feature {
+    background: #0d6efd;
+}
+.navbar .nav-link,
+.navbar .navbar-brand {
+    color: #fff !important;
+}
+.hero {
+    background: linear-gradient(150deg, #0048ff 0%, #1d8fdb 45%, #5ac8ff 100%);
+    color: #fff;
+}
+.hero h1 {
+    text-shadow: 2px 2px 12px rgba(0, 0, 0, .3);
+}
+.card-hover:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .18);
+}
+.product-card:hover img {
+    transform: scale(1.06);
+}
+.product-card img {
+    transition: transform .3s ease;
+}
+.btn-buy {
+    background: #ff6b00;
+    border: 0;
+}
+.btn-buy:hover {
+    background: #d95700;
+}
+.section-title {
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+.footer {
+    background: #0f172a;
+    color: #fff;
+}
+.form-control,
+.form-select {
+    border-radius: .35rem;
+}
+.modal-title {
+    font-weight: 700;
+}
+.badge-feature {
+    border-radius: .45rem;
+    color: #fff;
+}
+@media (max-width: 991px) {
+    .hero {
+        text-align: center;
+    }
+}
+
+.footer {
+    background: #0a0f29;
+    color: #eee;
+    position: relative;
+}
+.footer .footer-bar {
+    background: #02050f;
+    color: #adb5bd;
+    padding: 0.9rem 0;
+    border-top: 1px solid rgba(255,255,255,0.12);
+}
+.footer .footer-bar span {
+    font-size: .9rem;
+}

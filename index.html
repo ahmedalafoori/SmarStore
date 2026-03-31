@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+    <title>SmarStore - متجر الهواتف الذكية</title>
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark shadow-sm" style="background-color:#0d6efd;">
+        <div class="container">
+            <a class="navbar-brand" href="#">SmarStore</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="تبديل التنقل">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="#hero">الرئيسية</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#features">المميزات</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#products">المنتجات</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#offers">عروض خاصة</a></li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="productsDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">الهواتف</a>
+                        <ul class="dropdown-menu" aria-labelledby="productsDropdown" style="right:0; left:auto;">
+                            <li><a class="dropdown-item" href="#">سامسونج</a></li>
+                            <li><a class="dropdown-item" href="#">آيفون</a></li>
+                            <li><a class="dropdown-item" href="#">قوقل بكسل</a></li>
+                            <li><a class="dropdown-item" href="#">ون بلس</a></li>
+                            <li><a class="dropdown-item" href="#">شاومي</a></li>
+                            <li><a class="dropdown-item" href="#">هواوي</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item"><a class="nav-link" href="#contact">تواصل</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="hero" class="hero py-5">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-7 col-md-8">
+                    <h1 class="display-5 fw-bold">SmarStore - متجر هواتف ذكية رسمي</h1>
+                    <p class="lead">أكبر تشكيلة هواتف ذكية ومستلزمات الهاتف مع أفضل العروض، شحن سريع وضمان أصلي.</p>
+                    <a href="#products" class="btn btn-light btn-lg px-4 me-2">تسوق الآن</a>
+                    <span class="badge badge-feature px-3 py-2">خصم 20% على أول طلب هاتف</span>
+                </div>
+                <div class="col-lg-5 col-md-4 d-none d-md-block">
+                    <img src="imaga/galaxy22ultra.png" alt="تسوق ذكي" class="img-fluid rounded" style="box-shadow: 0 15px 35px rgba(0,0,0,.2);" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESPONSIVE MESSAGES -->
+    <div class="container">
+        <div class="row mb-3">
+            <div class="col-12 d-none d-md-block alert alert-info text-center">أنت الآن في وضع شاشة متوسطة أو أكبر - استمتع بتجربة محسّنة</div>
+            <div class="col-12 d-block d-md-none alert alert-warning text-center">أنت على شاشة صغيرة جدًا (XS) - تصفح بأسلاسة!</div>
+        </div>
+    </div>
+
+    <!-- FEATURES -->
+    <section id="features" class="py-5">
+        <div class="container">
+            <h2 class="section-title">لماذا SmarStore؟</h2>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6">
+                    <div class="card card-hover h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">شحن سريع</h5>
+                            <p class="card-text">توصيل المنتجات خلال 24-48 ساعة داخل المدن.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="card card-hover h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">منتجات أصلية</h5>
+                            <p class="card-text">ضمان الجودة وموثوقية المنتج من الماركات المعروفة.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="card card-hover h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">أسعار مناسبة</h5>
+                            <p class="card-text">عروض وخصومات مستمرة لجميع الفئات.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="card card-hover h-100 border-0 shadow-sm">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">دعم فني</h5>
+                            <p class="card-text">دعم مباشر خلال 24 ساعة لخدمتك في أي وقت.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section id="products" class="py-5 bg-white">
+        <div class="container">
+            <h2 class="section-title">منتجاتنا المميزة</h2>
+            <div class="row g-4">
+
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="card product-card card-hover h-100 border-0 shadow-sm">
+                        <img src="imaga/galaxy22ultra.png" class="card-img-top" alt="سامسونج جالاكسي S22 ألترا" />
+                        <div class="card-body">
+                            <h5 class="card-title">سامسونج جالاكسي S22 ألترا</h5>
+                            <p class="card-text">هاتف بمواصفات متقدمة وشاشة 6.8" Dynamic AMOLED. السعر: 2599 ريال</p>
+                            <ul class="list-unstyled small mb-3">
+                               <li>• معالج ثماني النواة</li>
+                               <li>• كاميرا 64MP + 12MP</li>
+                               <li>• بطارية 5000mAh</li>
+                            </ul>
+                            <div class="d-flex justify-content-between">
+                                <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#previewModal" data-name="سامسونج جالاكسي S22 ألترا" data-price="2599 ريال" data-image="imaga/galaxy22ultra.png" data-desc="معالج قوي، كاميرا عالية الدقة، وشحن فائق السرعة.">معاينة</button>
+                                <button class="btn btn-buy btn-sm text-white" onclick="buyNow('هاتف ذكي متطور')">شراء</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="card product-card card-hover h-100 border-0 shadow-sm">
+                        <img src="imaga/iphone 15.png" class="card-img-top" alt="آيفون 15" />
+                        <div class="card-body">
+                            <h5 class="card-title">آيفون 15</h5>
+                            <p class="card-text">هاتف مع تصميم جديد وكاميرا مزدوجة. السعر: 2799 ريال</p>
+                            <ul class="list-unstyled small mb-3">
+                               <li>• شاشة 6.5" سوبر أموليد</li>
+                               <li>• رام 8GB</li>
+                               <li>• شحن سريع 45W</li>
+                            </ul>
+                            <div class="d-flex justify-content-between">
+                                <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#previewModal" data-name="آيفون 15" data-price="2799 ريال" data-image="imaga/iphone 15.png" data-desc="كاميرا متطورة، شاشة Super Retina، معالج A17.">معاينة</button>
+                                <button class="btn btn-buy btn-sm text-white" onclick="buyNow('هاتف متميز')">شراء</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="card product-card card-hover h-100 border-0 shadow-sm">
+                        <img src="imaga/OnePlus 11.png" class="card-img-top" alt="ون بلس 11" />
+                        <div class="card-body">
+                            <h5 class="card-title">ون بلس 11</h5>
+                            <p class="card-text">هاتف بأداء فائق وشحن سريع. السعر: 1899 ريال</p>
+                            <ul class="list-unstyled small mb-3">
+                               <li>• شاشة 6.2" HD+</li>
+                               <li>• رام 4GB</li>
+                               <li>• بطارية 4500mAh</li>
+                            </ul>
+                            <div class="d-flex justify-content-between">
+                                <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#previewModal" data-name="ون بلس 11" data-price="1899 ريال" data-image="imaga/OnePlus 11.png" data-desc="شاشة Fluid AMOLED، معالج قوي، شحن 100W.">معاينة</button>
+                                <button class="btn btn-buy btn-sm text-white" onclick="buyNow('ون بلس 11')">شراء</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="card product-card card-hover h-100 border-0 shadow-sm">
+                        <img src="imaga/xiaomi13pro.png" class="card-img-top" alt="شاومي 13 برو" />
+                        <div class="card-body">
+                            <h5 class="card-title">شاومي 13 برو</h5>
+                            <p class="card-text">هاتف متقدم مع كاميرا Hasselblad ومواصفات ممتازة. السعر: 1499 ريال</p>
+                            <ul class="list-unstyled small mb-3">
+                               <li>• شاشة 6.7" Full HD+</li>
+                               <li>• كاميرا 64MP + 16MP</li>
+                               <li>• تخزين 128GB</li>
+                            </ul>
+                            <div class="d-flex justify-content-between">
+                                <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#previewModal" data-name="شاومي 13 برو" data-price="1499 ريال" data-image="imaga/xiaomi13pro.png" data-desc="كاميرات Hasselblad، أداء سريع، شحن 120W.">معاينة</button>
+                                <button class="btn btn-buy btn-sm text-white" onclick="buyNow('شاومي 13 برو')">شراء</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="card product-card card-hover h-100 border-0 shadow-sm">
+                        <img src="imaga/galaxys23.png" class="card-img-top" alt="سامسونج جالاكسي S23" />
+                        <div class="card-body">
+                            <h5 class="card-title">سامسونج جالاكسي S23</h5>
+                            <p class="card-text">هاتف قوي مع تصميم أنيق وميزات ممتازة. السعر: 2399 ريال</p>
+                            <ul class="list-unstyled small mb-3">
+                               <li>• شاشة 6.1" Dynamic AMOLED</li>
+                               <li>• كاميرا 50MP</li>
+                               <li>• رام 8GB</li>
+                            </ul>
+                            <div class="d-flex justify-content-between">
+                                <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#previewModal" data-name="سامسونج جالاكسي S23" data-price="2399 ريال" data-image="imaga/galaxys23.png" data-desc="أداء قوي، كاميرا عالية الجودة، بطارية معقولة.">معاينة</button>
+                                <button class="btn btn-buy btn-sm text-white" onclick="buyNow('سامسونج جالاكسي S23')">شراء</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="card product-card card-hover h-100 border-0 shadow-sm">
+                        <img src="imaga/Huaweip60.png" class="card-img-top" alt="هواوي P60" />
+                        <div class="card-body">
+                            <h5 class="card-title">هواوي P60</h5>
+                            <p class="card-text">هاتف هواوي الراقي مع كاميرا احترافية وتصميم قوي. السعر: 2199 ريال</p>
+                            <ul class="list-unstyled small mb-3">
+                               <li>• شاشة OLED 6.6"</li>
+                               <li>• كاميرا 50MP + 40MP</li>
+                               <li>• شحن 66W</li>
+                            </ul>
+                            <div class="d-flex justify-content-between">
+                                <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#previewModal" data-name="هواوي P60" data-price="2199 ريال" data-image="imaga/Huaweip60.png" data-desc="كاميرا متطورة، أداء سلس، معالج قوي.">معاينة</button>
+                                <button class="btn btn-buy btn-sm text-white" onclick="buyNow('هواوي P60')">شراء</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="card product-card card-hover h-100 border-0 shadow-sm">
+                        <img src="imaga/ipone15promax.png" class="card-img-top" alt="آيفون 15 برو ماكس" />
+                        <div class="card-body">
+                            <h5 class="card-title">آيفون 15 برو ماكس</h5>
+                            <p class="card-text">أحدث هاتف أبل مع أداء فائق ومزايا تصوير استثنائية. السعر: 3999 ريال</p>
+                            <ul class="list-unstyled small mb-3">
+                               <li>• شاشة 6.7" ProMotion</li>
+                               <li>• كاميرا 48MP مع LiDAR</li>
+                               <li>• معالج A18</li>
+                            </ul>
+                            <div class="d-flex justify-content-between">
+                                <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#previewModal" data-name="آيفون 15 برو ماكس" data-price="3999 ريال" data-image="imaga/ipone15promax.png" data-desc="أفضل أداء وأفضل شاشة، مثالي لمحبّي التفوق.">معاينة</button>
+                                <button class="btn btn-buy btn-sm text-white" onclick="buyNow('آيفون 15 برو ماكس')">شراء</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="card product-card card-hover h-100 border-0 shadow-sm">
+                        <img src="imaga/Not10pro.png" class="card-img-top" alt="نوكيا 10 برو" />
+                        <div class="card-body">
+                            <h5 class="card-title">نوكيا 10 برو</h5>
+                            <p class="card-text">هاتف بفئة متوسطة مع بطارية عملاقة وتحمل ممتاز. السعر: 1099 ريال</p>
+                            <ul class="list-unstyled small mb-3">
+                               <li>• شاشة 6.5" Full HD+</li>
+                               <li>• بطارية 6000mAh</li>
+                               <li>• رام 8GB</li>
+                            </ul>
+                            <div class="d-flex justify-content-between">
+                                <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#previewModal" data-name="نوكيا 10 برو" data-price="1099 ريال" data-image="imaga/Not10pro.png" data-desc="عمر بطارية طويل، متانة عالية، أداء ثابت.">معاينة</button>
+                                <button class="btn btn-buy btn-sm text-white" onclick="buyNow('نوكيا 10 برو')">شراء</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-xl-3 col-lg-4 col-md-6">
+                    <div class="card product-card card-hover h-100 border-0 shadow-sm">
+                        <img src="imaga/sonyxperia.png" class="card-img-top" alt="سوني اكسبيريا" />
+                        <div class="card-body">
+                            <h5 class="card-title">سوني اكسبيريا</h5>
+                            <p class="card-text">هاتف مخصص لعشاق التصوير المرئي والصوت الممتاز. السعر: 1799 ريال</p>
+                            <ul class="list-unstyled small mb-3">
+                               <li>• شاشة 6.1" OLED</li>
+                               <li>• كاميرا 50MP مع تثبيت ممتاز</li>
+                               <li>• صوت Hi-Res عالي الجودة</li>
+                            </ul>
+                            <div class="d-flex justify-content-between">
+                                <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#previewModal" data-name="سوني اكسبيريا" data-price="1799 ريال" data-image="imaga/sonyxperia.png" data-desc="كاميرات سينمائية، صوت فائق، وتصميم أنيق.">معاينة</button>
+                                <button class="btn btn-buy btn-sm text-white" onclick="buyNow('سوني اكسبيريا')">شراء</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- OFFERS -->
+    <section id="offers" class="py-5">
+        <div class="container">
+            <h2 class="section-title">عروضنا الخاصة</h2>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="card card-hover border-0 shadow-sm">
+                        <img src="imaga/galaxy22ultra.png" class="card-img-top" alt="عرض Galaxy S22 Ultra" />
+                        <div class="card-body">
+                            <h5 class="card-title">عرض Galaxy S22 Ultra</h5>
+                            <p class="card-text">خفض 15% على سامسونج جالاكسي S22 ألترا + شاحن مجاني.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="card card-hover border-0 shadow-sm">
+                        <img src="imaga/iphone 15.png" class="card-img-top" alt="عرض iPhone 15" />
+                        <div class="card-body">
+                            <h5 class="card-title">عرض iPhone 15</h5>
+                            <p class="card-text">خصم 10% وغطاء حماية مجانًا عند الشراء اليوم.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-12">
+                    <div class="card card-hover border-0 shadow-sm">
+                        <img src="imaga/OnePlus 11.png" class="card-img-top" alt="عرض OnePlus 11" />
+                        <div class="card-body">
+                            <h5 class="card-title">عرض OnePlus 11</h5>
+                            <p class="card-text">سعر خاص + سماعات بلوتوث مجانية مع الطلب.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer py-5">
+        <div class="container" id="contact">
+            <div class="row g-4">
+                <div class="col-12">
+                    <h4 class="mb-3">موقعنا على الخريطة</h4>
+                    <div class="ratio ratio-16x9 rounded overflow-hidden border border-light shadow-sm">
+                        <iframe
+                          src="https://www.google.com/maps/embed?pb=!1m18..." 
+                          allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-4 mt-4">
+                <div class="col-12">
+                    <h4 class="mb-3">نموذج تواصل</h4>
+                    <div class="bg-white p-4 rounded shadow-sm">
+                        <form id="contactForm" class="text-dark">
+                        <div class="mb-3">
+                            <label for="name" class="form-label">الاسم الكامل</label>
+                            <input type="text" class="form-control" id="name" required />
+                        </div>
+                        <div class="mb-3">
+                            <label for="phone" class="form-label">رقم الهاتف</label>
+                            <input type="tel" class="form-control" id="phone" required />
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">البريد الإلكتروني</label>
+                            <input type="email" class="form-control" id="email" required />
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">التعليقات</label>
+                            <textarea class="form-control" id="message" rows="3" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">إرسال</button>
+                    </form>
+                </div>
+            </div>
+            <div class="row mt-4">
+                <div class="col-12 text-center text-white">© 2026 SmarStore. جميع الحقوق محفوظة.</div>
+            </div>
+            <div class="footer-bar mt-3">
+                <div class="container text-center">
+                    <span>مصمم بواسطة عبدالرحمن عكيش - SmarStore</span>
+                    
+                </div>
+                 <div class="container text-center">
+                    <span> مصمم بواسطةعبدالعزيزالنصيري  - SmarStore</span>
+                    
+                
+            </div>
+        </div>
+    </footer>
+
+    <!-- PREVIEW MODAL -->
+    <div class="modal fade" id="previewModal" tabindex="-1" aria-labelledby="previewModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title" id="previewModalLabel">معاينة المنتج</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="إغلاق"></button>
+          </div>
+          <div class="modal-body row">
+            <div class="col-md-6 text-center">
+              <img id="preview-image" src="imaga/galaxy22ultra.png" alt="معاينة" class="img-fluid rounded">
+            </div>
+            <div class="col-md-6">
+              <h5 id="preview-name" class="mt-2">اسم المنتج</h5>
+              <p id="preview-desc">وصف سريع للمنتج</p>
+              <p class="fw-bold" id="preview-price">السعر</p>
+              <button type="button" class="btn btn-success" onclick="confirmPurchase();" data-bs-dismiss="modal">اشتري الآن</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        const previewModal = document.getElementById('previewModal');
+        previewModal.addEventListener('show.bs.modal', function (event) {
+            const button = event.relatedTarget;
+            const name = button.getAttribute('data-name');
+            const price = button.getAttribute('data-price');
+            const image = button.getAttribute('data-image');
+            const desc = button.getAttribute('data-desc');
+            document.getElementById('preview-name').textContent = name;
+            document.getElementById('preview-price').textContent = 'السعر: ' + price;
+            document.getElementById('preview-desc').textContent = desc;
+            document.getElementById('preview-image').src = image;
+        });
+
+        function buyNow(productName) {
+            const msg = `تم إضافة المنتج \"${productName}\" إلى عربة التسوق (تجريبي)!`;
+            const alertElement = document.createElement('div');
+            alertElement.className = 'alert alert-success alert-dismissible fade show position-fixed top-0 end-0 m-3';
+            alertElement.style.zIndex = 9999;
+            alertElement.innerHTML = `<strong>نجاح!</strong> ${msg} <button type='button' class='btn-close' data-bs-dismiss='alert'></button>`;
+            document.body.appendChild(alertElement);
+            setTimeout(() => {bootstrap.Alert.getOrCreateInstance(alertElement).close();}, 2500);
+        }
+
+        function confirmPurchase() {
+            const msg = 'شكراً، تم تأكيد طلبك! سنقوم بالتواصل معك قريباً.';
+            const alertElement = document.createElement('div');
+            alertElement.className = 'alert alert-success alert-dismissible fade show position-fixed top-0 end-0 m-3';
+            alertElement.style.zIndex = 9999;
+            alertElement.innerHTML = `<strong>نجاح!</strong> ${msg} <button type='button' class='btn-close' data-bs-dismiss='alert'></button>`;
+            document.body.appendChild(alertElement);
+            setTimeout(() => {bootstrap.Alert.getOrCreateInstance(alertElement).close();}, 2800);
+        }
+
+        document.getElementById('contactForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            alert('تم إرسال النموذج بنجاح، شكرًا لتواصلك معنا!');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
